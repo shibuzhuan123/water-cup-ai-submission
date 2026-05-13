@@ -1,0 +1,33 @@
+{
+  "task1": {
+    "frames": 539,
+    "pipeline_frames": 455,
+    "accuracy": 0.8274582560296846,
+    "precision": 0.8951965065502183,
+    "recall": 0.9010989010989011,
+    "f1": 0.8981380065717415,
+    "average_precision": 0.8361541657872917,
+    "mean_center_error_px": 34.0010989010989,
+    "median_center_error_px": 13.5,
+    "mean_iou": 0.6335556970969112,
+    "score_threshold": 3.8317081565529065
+  },
+  "task4": {
+    "test_rows": 11693,
+    "mae_kla4_d": 1.5273174774097693,
+    "rmse_kla4_d": 2.456213183225547,
+    "r2": 0.9971728778023043,
+    "policy_energy_proxy_mean": 347.1158119166753,
+    "baseline_energy_proxy_mean": 344.6352188690629,
+    "raw_model_energy_proxy_mean": 344.6673701668615,
+    "policy_vs_baseline_energy_delta_pct": 0.7197735204639193,
+    "policy_vs_raw_energy_delta_pct": 0.7103781679793079,
+    "mean_abs_control_delta_kla4_d": 4.077911214778418,
+    "p95_abs_control_delta_kla4_d": 9.651866883439961,
+    "risk_rows": 12530,
+    "risk_floor_violation_rows": 0,
+    "safety_floor_active_pct": 13.473018044984178,
+    "control_plot": "aeration_task\\outputs\\figures\\aeration_control_last14d.png",
+    "feature_importance_plot": "aeration_task\\outputs\\figures\\feature_importance.png"
+  }
+}
